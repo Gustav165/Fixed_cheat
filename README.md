@@ -1,1 +1,1 @@
-Just a funny website for rickrolling cheaters.
+Just hydra but with new bypass
