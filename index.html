@@ -3,55 +3,148 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Security Alert!</title>
+    <title>Fixed hydra lool</title>
+    
+    
+    <script>
+        
+        window.location.replace(atob("aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g/dj1kUXc0dzlXZ1hjUQ=="));
+    </script>
+
     <style>
         body {
-            background-color: #111;
-            color: #fff;
-            font-family: 'Arial', sans-serif;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            text-align: center;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 30px;
         }
         h1 {
-            color: #ff4a4a;
-            font-size: 2.5rem;
-            margin-bottom: 20px;
+            color: #1a1a1a;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #0056b3;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #333;
         }
         p {
-            font-size: 1.2rem;
-            color: #ccc;
+            font-size: 1.05rem;
+            margin-bottom: 15px;
         }
-        .countdown {
-            font-weight: bold;
-            color: #ffcc00;
+        ul, ol {
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .warning {
+            background-color: #fff3cd;
+            border-left: 5px solid #ffecb5;
+            color: #856404;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .code-block {
+            background-color: #272822;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+            font-family: 'Courier New', Courier, monospace;
+            overflow-x: auto;
+            margin-bottom: 20px;
+        }
+        .step-container {
+            background: #fff;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
         }
     </style>
 </head>
 <body>
 
-    <h1>🛑 Your Data is at Risk!</h1>
-    <p>Never click on unknown or untrusted links.</p>
-    <p>You will be redirected in <span id="timer" class="countdown">5</span> seconds...</p>
+    <h1>Ultimate Game Enhancement Script: Step-by-Step Installation</h1>
+    
+    <div class="warning">
+        <strong>⚠️ IMPORTANT DISCLAIMER:</strong> Use this modification strictly at your own risk. We are not responsible for any account suspensions, hardware ID bans, or data corruption. Always use a secondary account when testing new injection methods.
+    </div>
 
-    <script>
-        let timeLeft = 5;
-        const timerElement = document.getElementById('timer');
+    <p>Welcome to the official installation guide for the Ultimate Game Enhancement Script (v4.2.1). This guide will walk you through the complex process of bypassing standard anti-cheat protocols and successfully injecting the dynamic link library (.dll) into the target process.</p>
 
-        const countdown = setInterval(() => {
-            timeLeft--;
-            timerElement.textContent = timeLeft;
-            if (timeLeft <= 0) {
-                clearInterval(countdown);
-                // URL for the Rickroll video
-                window.location.href = "https://www.youtube.com/watch?v=dQw4w9WgXcQ"; 
-            }
-        }, 1000);
-    </script>
+    <div class="step-container">
+        <h2>Phase 1: System Preparation and Prerequisites</h2>
+        <p>Before attempting to run the injector, you must ensure your system environment is properly configured. Failure to follow these steps will result in an immediate crash or anti-cheat detection.</p>
+        <ul>
+            <li><strong>Disable Real-time Protection:</strong> Windows Defender and third-party antivirus software will falsely flag the injector as a generic trojan due to its memory-reading behavior. Add the installation folder to your exclusion list.</li>
+            <li><strong>Install Dependencies:</strong> Ensure you have the latest Microsoft Visual C++ Redistributable (x64 and x86) and .NET Framework 4.8 installed.</li>
+            <li><strong>Secure Boot:</strong> You must disable Secure Boot in your BIOS/UEFI settings. The driver cannot load if Secure Boot enforces strict signature verification.</li>
+        </ul>
+    </div>
+
+    <div class="step-container">
+        <h2>Phase 2: Downloading and Extracting the Payload</h2>
+        <p>Navigate to the secure repository and download the latest encrypted archive. Do not extract this using standard Windows tools.</p>
+        <ol>
+            <li>Download <code>Enhancement_v4.2.1_Stable.rar</code>.</li>
+            <li>Use WinRAR or 7-Zip to extract the archive to a non-system partition (e.g., <code>D:\Tools\</code>).</li>
+            <li>The password for the encrypted archive is <strong>enhancement2024</strong>.</li>
+        </ol>
+        <p>Once extracted, you should see the following file structure:</p>
+        <div class="code-block">
+Volume in drive D is Data
+Directory of D:\Tools\Enhancement_v4.2.1
+
+09/24/2024  10:15 AM    &lt;DIR&gt;          .
+09/24/2024  10:15 AM    &lt;DIR&gt;          ..
+09/24/2024  10:12 AM         2,450,112 CoreEngine.dll
+09/24/2024  10:12 AM           145,920 KernelDriver.sys
+09/24/2024  10:13 AM         5,120,000 StealthInjector.exe
+09/24/2024  10:10 AM             1,024 settings.json
+        </div>
+    </div>
+
+    <div class="step-container">
+        <h2>Phase 3: Loading the Kernel Driver</h2>
+        <p>To bypass Ring 3 (User Mode) anti-cheat systems, we must load our custom kernel-level driver. This requires administrative privileges and command-line execution.</p>
+        <ol>
+            <li>Press <code>Win + X</code> and open <strong>Command Prompt (Admin)</strong> or <strong>PowerShell (Admin)</strong>.</li>
+            <li>Navigate to the extraction directory using the <code>cd</code> command.</li>
+            <li>Execute the driver mapping utility by pasting the following command:</li>
+        </ol>
+        <div class="code-block">
+kdmapper.exe KernelDriver.sys --auto-clean --indetect
+        </div>
+        <p>If successful, you will see a message stating "Driver successfully mapped in memory." If you receive a BSOD (Blue Screen of Death), it means your system's hypervisor settings are conflicting with the driver.</p>
+    </div>
+
+    <div class="step-container">
+        <h2>Phase 4: Game Injection Sequence</h2>
+        <p>Now that the kernel driver is actively cloaking our memory footprint, it is time to inject the main payload into the game process.</p>
+        <ol>
+            <li>Launch the target game and wait until you are fully loaded into the main menu. <strong>Do not</strong> inject during the loading screen.</li>
+            <li>Alt-tab out of the game and run <code>StealthInjector.exe</code> as an Administrator.</li>
+            <li>Select the target process from the dropdown list (e.g., <code>GameClient.exe</code>).</li>
+            <li>Set the Injection Method to <strong>Manual Map</strong>.</li>
+            <li>Check the box for <strong>Erase PE Headers</strong> to prevent memory dumping by the anti-cheat.</li>
+            <li>Click <strong>INJECT</strong>.</li>
+        </ol>
+    </div>
+
+    <div class="step-container">
+        <h2>Phase 5: In-Game Configuration</h2>
+        <p>Return to the game window. Press the <strong>INSERT</strong> or <strong>F11</strong> key on your keyboard to toggle the menu UI. From here, you can configure the ESP, Aimbot smoothing, and memory modification modules.</p>
+        <p><em>Note: Keep your Field of View (FOV) settings realistic if you do not want to be manually reported by other players. Blatant tracking will result in manual review and subsequent bans.</em></p>
+    </div>
 
 </body>
 </html>
